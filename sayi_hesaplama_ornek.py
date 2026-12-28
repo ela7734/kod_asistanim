@@ -1,4 +1,4 @@
-carpim = 1
-for sayi in range(1, 10):
-    carpim *= sayi
-print("Çarpım sonucu:", carpim)
+for i in range(1,7):
+    print(str(i)*i)
+for i in range(1,7):
+    print(i*i)
